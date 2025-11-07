@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kalinovskaya_Pr33_zd_2", "Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2.csproj", "{6733708B-0863-4EEA-B140-00C1EA078282}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6733708B-0863-4EEA-B140-00C1EA078282}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6733708B-0863-4EEA-B140-00C1EA078282}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6733708B-0863-4EEA-B140-00C1EA078282}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6733708B-0863-4EEA-B140-00C1EA078282}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F4875E60-A431-46B9-95D3-52B82CE20FDE}
+	EndGlobalSection
+EndGlobal

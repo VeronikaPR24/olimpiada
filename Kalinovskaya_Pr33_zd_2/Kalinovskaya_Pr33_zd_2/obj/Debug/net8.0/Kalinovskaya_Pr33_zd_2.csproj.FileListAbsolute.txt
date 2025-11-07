@@ -1,0 +1,14 @@
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\bin\Debug\net8.0\Kalinovskaya_Pr33_zd_2.exe
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\bin\Debug\net8.0\Kalinovskaya_Pr33_zd_2.deps.json
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\bin\Debug\net8.0\Kalinovskaya_Pr33_zd_2.runtimeconfig.json
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\bin\Debug\net8.0\Kalinovskaya_Pr33_zd_2.dll
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\bin\Debug\net8.0\Kalinovskaya_Pr33_zd_2.pdb
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\obj\Debug\net8.0\Kalinovskaya_Pr33_zd_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\obj\Debug\net8.0\Kalinovskaya_Pr33_zd_2.AssemblyInfoInputs.cache
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\obj\Debug\net8.0\Kalinovskaya_Pr33_zd_2.AssemblyInfo.cs
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\obj\Debug\net8.0\Kalinovskaya_Pr33_zd_2.csproj.CoreCompileInputs.cache
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\obj\Debug\net8.0\Kalinovskaya_Pr33_zd_2.dll
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\obj\Debug\net8.0\refint\Kalinovskaya_Pr33_zd_2.dll
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\obj\Debug\net8.0\Kalinovskaya_Pr33_zd_2.pdb
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\obj\Debug\net8.0\Kalinovskaya_Pr33_zd_2.genruntimeconfig.cache
+C:\Users\konfetkakrasotka\Desktop\олимп\Kalinovskaya_Pr33_zd_2\Kalinovskaya_Pr33_zd_2\obj\Debug\net8.0\ref\Kalinovskaya_Pr33_zd_2.dll
